@@ -1,0 +1,19 @@
+menu "ECU 2 - AEB Controller Configuration"
+
+    config AEB_CAN_TX_GPIO
+        int "TX GPIO number"
+        default 21 if IDF_TARGET_ESP32
+        default 0
+        help
+            GPIO number used for the TWAI TX signal. Connect the TX signal to
+            your CAN transceiver. PROVISÓRIO.
+
+    config AEB_CAN_RX_GPIO
+        int "RX GPIO number"
+        default 22 if IDF_TARGET_ESP32
+        default 2
+        help
+            GPIO number used for the TWAI RX signal. Connect the RX signal to
+            your CAN transceiver. PROVISÓRIO.
+
+endmenu

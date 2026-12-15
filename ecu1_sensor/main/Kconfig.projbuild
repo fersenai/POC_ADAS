@@ -1,0 +1,31 @@
+menu "ECU 1 - Vehicle/Sensor Configuration"
+
+    config AEB_CAN_TX_GPIO
+        int "TWAI TX GPIO number"
+        default 5 if IDF_TARGET_ESP32
+        default 0
+        help
+            GPIO for the TWAI TX signal (to SN65HVD230 D/TXD). PROVISÓRIO.
+
+    config AEB_CAN_RX_GPIO
+        int "TWAI RX GPIO number"
+        default 4 if IDF_TARGET_ESP32
+        default 2
+        help
+            GPIO for the TWAI RX signal (to SN65HVD230 R/RXD). PROVISÓRIO.
+
+    config AEB_I2C_SDA_GPIO
+        int "I2C SDA GPIO number (VL53L0X)"
+        default 21 if IDF_TARGET_ESP32
+        default 0
+        help
+            GPIO for the I2C SDA signal (VL53L0X). PROVISÓRIO.
+
+    config AEB_I2C_SCL_GPIO
+        int "I2C SCL GPIO number (VL53L0X)"
+        default 22 if IDF_TARGET_ESP32
+        default 2
+        help
+            GPIO for the I2C SCL signal (VL53L0X). PROVISÓRIO.
+
+endmenu

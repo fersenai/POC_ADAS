@@ -1,0 +1,14 @@
+menu "AEB - Log de frames CAN"
+
+    config AEB_CAN_LOG_STEP
+        int "Logar 1 a cada N frames (pelo alive counter); 0 desliga"
+        range 0 16
+        default 4
+        help
+            Loga os frames CAN cujo alive counter (0..15) é múltiplo de N,
+            com bytes crus e valores decodificados (tag "can"). Use 1, 2, 4,
+            8 ou 16 para que transmissor e receptor loguem exatamente os
+            mesmos frames. 1 = todos os frames; 0 = log desligado.
+            Saltos do alive na recepção são sempre avisados.
+
+endmenu

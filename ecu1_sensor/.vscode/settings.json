@@ -1,0 +1,8 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPath": "/home/nando/esp/v5.3.1/esp-idf",
+  "idf.toolsPath": "/home/nando/.espressif",
+  "idf.pythonInstallPath": "/home/nando/.local/bin/python",
+  "idf.flashType": "UART",
+  "idf.port": "/dev/ttyUSB0"
+}

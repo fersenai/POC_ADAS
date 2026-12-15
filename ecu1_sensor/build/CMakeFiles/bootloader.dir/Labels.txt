@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/CMakeFiles/bootloader
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/CMakeFiles/bootloader.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/CMakeFiles/bootloader-complete.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

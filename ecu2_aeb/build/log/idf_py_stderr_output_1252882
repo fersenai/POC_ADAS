@@ -1,0 +1,7 @@
+CMake Error at run_serial_tool.cmake:66 (message):
+  
+  /home/nando/.espressif/python_env/idf5.3_py3.14_env/bin/python;;/home/nando/esp/v5.3.1/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32
+  failed.
+
+
+

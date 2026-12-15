@@ -1,0 +1,20 @@
+[1/12] Performing build step for 'bootloader'
+[1/1] cd "/home/nando/Área de Trabalho/novo/ecu1_sensor/build/bootloader/esp-idf/esptool_py" && /home/nando/.espressif/python_env/idf5.3_py3.14_env/bin/python /home/nando/esp/v5.3.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/nando/Área\ de\ Trabalho/novo/ecu1_sensor/build/bootloader/bootloader.bin
+Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+[2/12] No install step for 'bootloader'
+[3/12] Completed 'bootloader'
+[4/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/can_driver.c.obj
+[5/12] Building C object esp-idf/common/CMakeFiles/__idf_common.dir/twai_bus.c.obj
+[6/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[7/12] Linking C static library esp-idf/common/libcommon.a
+[8/12] Linking C static library esp-idf/main/libmain.a
+[9/12] Generating ld/sections.ld
+[10/12] Linking CXX executable ecu1_sensor.elf
+[11/12] Generating binary image from built executable
+esptool.py v4.14.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/nando/Área de Trabalho/novo/ecu1_sensor/build/ecu1_sensor.bin
+[12/12] cd "/home/nando/Área de Trabalho/novo/ecu1_sensor/build/esp-idf/esptool_py" && /home/nando/.espressif/python_env/idf5.3_py3.14_env/bin/python /home/nando/esp/v5.3.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/nando/Área\ de\ Trabalho/novo/ecu1_sensor/build/partition_table/partition-table.bin /home/nando/Área\ de\ Trabalho/novo/ecu1_sensor/build/ecu1_sensor.bin
+ecu1_sensor.bin binary size 0x34440 bytes. Smallest app partition is 0x100000 bytes. 0xcbbc0 bytes (80%) free.

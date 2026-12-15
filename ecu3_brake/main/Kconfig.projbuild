@@ -1,0 +1,79 @@
+menu "ECU 3 - Brake Controller Configuration"
+
+    config AEB_CAN_TX_GPIO
+        int "TWAI TX GPIO number"
+        default 21 if IDF_TARGET_ESP32
+        default 0
+        help
+            GPIO for the TWAI TX signal (to SN65HVD230 D/TXD). PROVISÓRIO.
+
+    config AEB_CAN_RX_GPIO
+        int "TWAI RX GPIO number"
+        default 22 if IDF_TARGET_ESP32
+        default 2
+        help
+            GPIO for the TWAI RX signal (to SN65HVD230 R/RXD). PROVISÓRIO.
+
+    config AEB_L293D_IN1_GPIO
+        int "L293D IN1 GPIO (motor esquerdo)"
+        default 25 if IDF_TARGET_ESP32
+        default 0
+        help
+            Direção do motor esquerdo. PROVISÓRIO.
+
+    config AEB_L293D_IN2_GPIO
+        int "L293D IN2 GPIO (motor esquerdo)"
+        default 26 if IDF_TARGET_ESP32
+        default 0
+        help
+            Direção do motor esquerdo. PROVISÓRIO.
+
+    config AEB_L293D_EN12_GPIO
+        int "L293D EN1,2 GPIO (PWM motor esquerdo)"
+        default 27 if IDF_TARGET_ESP32
+        default 0
+        help
+            Habilitação/PWM do motor esquerdo (LEDC). PROVISÓRIO.
+
+    config AEB_L293D_IN3_GPIO
+        int "L293D IN3 GPIO (motor direito)"
+        default 32 if IDF_TARGET_ESP32
+        default 0
+        help
+            Direção do motor direito. PROVISÓRIO.
+
+    config AEB_L293D_IN4_GPIO
+        int "L293D IN4 GPIO (motor direito)"
+        default 33 if IDF_TARGET_ESP32
+        default 0
+        help
+            Direção do motor direito. PROVISÓRIO.
+
+    config AEB_L293D_EN34_GPIO
+        int "L293D EN3,4 GPIO (PWM motor direito)"
+        default 14 if IDF_TARGET_ESP32
+        default 0
+        help
+            Habilitação/PWM do motor direito (LEDC). PROVISÓRIO.
+
+    config AEB_START_BTN_GPIO
+        int "START button GPIO (0 = desabilitado)"
+        default 18 if IDF_TARGET_ESP32
+        default 0
+        help
+            Botão liga/desliga o acionamento (ativo em nível baixo). PROVISÓRIO.
+
+    config AEB_ESTOP_BTN_GPIO
+        int "E-STOP button GPIO (0 = desabilitado)"
+        default 19 if IDF_TARGET_ESP32
+        default 0
+        help
+            Botão de parada de emergência (ativo em nível baixo). PROVISÓRIO.
+
+    config AEB_PWM_FREQ_HZ
+        int "PWM frequency (Hz)"
+        default 5000
+        help
+            Frequência do PWM dos motores. PROVISÓRIO.
+
+endmenu
